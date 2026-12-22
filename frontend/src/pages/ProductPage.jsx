@@ -298,7 +298,7 @@ export default function ProductPage() {
               A 3D process animation and demonstration footage are available on request as part
               of technical discussions.
             </p>
-          </div>
+          </div>  
 
           <motion.div
             initial={{ opacity: 0, y: 40 }}
@@ -308,7 +308,7 @@ export default function ProductPage() {
             className="relative aspect-[16/9] overflow-hidden border border-white/15 group"
           >
             <motion.img
-              src={img(p.hero)}
+              src={img(p.motion)}
               alt=""
               initial={{ scale: 1.08 }}
               whileInView={{ scale: 1 }}
