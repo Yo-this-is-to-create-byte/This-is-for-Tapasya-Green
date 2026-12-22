@@ -171,8 +171,9 @@ const RAW = [
     category: "granulating",
     name: "High Shear Mixer Granulator",
     tag: "Wet Granulation",
-    hero: "machinery_1",
-    gallery: ["machinery_2", "laboratory_1", "plant_1"],
+    hero: "plant_1",
+    hero1: "plant_1",
+    gallery: [],
     short: "Bottom-drive high-shear mixer granulator for reproducible wet granulation at pilot and commercial scale.",
     quickSpecs: [
       { label: "Bowl Volume", value: "10 – 1200 L" },
@@ -214,7 +215,7 @@ const RAW = [
     name: "High Shear Mixer Granulator - R2T",
     tag: "R2T · Lab & Pilot Scale",
     hero: "laboratory_1",
-    gallery: ["machinery_1", "laboratory_2", "plant_1"],
+    gallery: [],
     short: "Compact R2T high-shear mixer granulator for formulation development, scale-up trials and small-batch production.",
     quickSpecs: [
       { label: "Bowl Volume", value: "2 – 25 L" },
@@ -254,7 +255,7 @@ const RAW = [
     name: "Binder Preparation Vessel",
     tag: "Binder / Paste Preparation",
     hero: "laboratory_2",
-    gallery: ["machinery_1", "plant_1", "machinery_2"],
+    gallery: [],
     short: "Jacketed binder preparation vessel for controlled heating, dissolution and transfer of granulation binders.",
     quickSpecs: [
       { label: "Volume", value: "25 – 1000 L" },
@@ -295,7 +296,7 @@ const RAW = [
     name: "Fluid Bed Equipment",
     tag: "FBD / FBE Series",
     hero: "plant_1",
-    gallery: ["machinery_1", "laboratory_1", "machinery_3"],
+    gallery: [],
     short: "Fluid bed equipment for precise drying, granulation and coating of pharma and nutraceutical granules from lab to commercial scale.",
     quickSpecs: [
       { label: "Batch", value: "5 – 500 kg" },
@@ -335,7 +336,7 @@ const RAW = [
     name: "Tray Dryer",
     tag: "Batch Drying",
     hero: "plant_1",
-    gallery: ["machinery_3", "laboratory_1", "machinery_1"],
+    gallery: [],
     short: "Hot-air tray dryer for solids, granules, powders and heat-tolerant intermediates.",
     quickSpecs: [
       { label: "Trays", value: "12 – 192" },
@@ -374,7 +375,7 @@ const RAW = [
     name: "Roto Cone Vacuum Dryer",
     tag: "RCVD · Low-Temperature Drying",
     hero: "plant_1",
-    gallery: ["laboratory_2", "machinery_2", "machinery_1"],
+    gallery: [],
     short: "Rotating double-cone vacuum dryer for gentle, low-temperature drying of heat-sensitive APIs with solvent recovery.",
     quickSpecs: [
       { label: "Volume", value: "50 – 4000 L" },
@@ -415,7 +416,7 @@ const RAW = [
     name: "Tap Cone Mill",
     tag: "Conical Screen Mill",
     hero: "machinery_3",
-    gallery: ["machinery_1", "machinery_2", "laboratory_1"],
+    gallery: [],
     short: "Conical screen mill for low-heat, low-dust size reduction and inline de-lumping of wet and dry granules.",
     quickSpecs: [
       { label: "Screen", value: "0.2 – 20 mm" },
@@ -453,7 +454,7 @@ const RAW = [
     name: "Under Driven Cone Mill",
     tag: "Bottom-Drive Conical Mill",
     hero: "machinery_3",
-    gallery: ["machinery_2", "plant_1", "laboratory_1"],
+    gallery: [],
     short: "Under-driven conical mill with the drive below the product zone for dust-tight, in-line size reduction.",
     quickSpecs: [
       { label: "Screen", value: "0.3 – 10 mm" },
@@ -490,7 +491,7 @@ const RAW = [
     name: "Multi Mill",
     tag: "Beater Mill",
     hero: "machinery_3",
-    gallery: ["machinery_1", "laboratory_1", "plant_1"],
+    gallery: [],
     short: "Beater-blade multi mill for wet and dry size reduction across granulation lines.",
     quickSpecs: [
       { label: "Motor", value: "3 – 7.5 HP" },
@@ -528,7 +529,7 @@ const RAW = [
     name: "Sifter Cum Multi Mill",
     tag: "Combined Sifting & Milling",
     hero: "machinery_3",
-    gallery: ["machinery_1", "laboratory_1", "plant_1"],
+    gallery: [],
     short: "Integrated sifter and multi mill on a single frame for one-pass screening and size reduction.",
     quickSpecs: [
       { label: "Motor", value: "3 – 7.5 HP" },
@@ -566,7 +567,7 @@ const RAW = [
     name: "Oscillating Granulator",
     tag: "Dry Sizing",
     hero: "machinery_2",
-    gallery: ["laboratory_1", "machinery_3", "plant_1"],
+    gallery: [],
     short: "Oscillating rotor for consistent dry sizing of wet or dried granules with tight PSD.",
     quickSpecs: [
       { label: "Sieve Range", value: "0.5 – 6 mm" },
@@ -604,7 +605,7 @@ const RAW = [
     name: "Vibratory Sifter",
     tag: "Gyro / Vibro Sifter",
     hero: "machinery_2",
-    gallery: ["machinery_3", "laboratory_1", "plant_1"],
+    gallery: [],
     short: "Gyroscopic vibratory sifter for grading, scalping and de-dusting of powders and granules.",
     quickSpecs: [
       { label: "Decks", value: "1 – 3" },
@@ -643,7 +644,7 @@ const RAW = [
     name: "Delumper",
     tag: "Lump Breaker",
     hero: "machinery_3",
-    gallery: ["machinery_1", "plant_1", "laboratory_1"],
+    gallery: [],
     short: "Heavy-duty delumper for breaking agglomerates and lumps in stored or conveyed powders before processing.",
     quickSpecs: [
       { label: "Throughput", value: "Up to 2000 kg/hr" },
@@ -682,7 +683,7 @@ const RAW = [
     name: "'V' Blender",
     tag: "V-Cone Tumble Blender",
     hero: "machinery_1",
-    gallery: ["machinery_3", "laboratory_2", "plant_1"],
+    gallery: [],
     short: "V-cone tumble blender giving gentle, dust-free blending of free-flowing granules and powders.",
     quickSpecs: [
       { label: "Capacity", value: "25 – 2000 L" },
@@ -718,7 +719,7 @@ const RAW = [
     name: "Conta Blender",
     tag: "Contained Blending",
     hero: "machinery_2",
-    gallery: ["laboratory_2", "plant_1", "machinery_3"],
+    gallery: [],
     short: "Container-loaded tumble blender for fully contained single-pot blending in OEB-rated pharma suites.",
     quickSpecs: [
       { label: "Container", value: "25 – 3000 L" },
@@ -757,7 +758,7 @@ const RAW = [
     name: "Octagonal Blender",
     tag: "Octagonal Tumble Blender",
     hero: "machinery_2",
-    gallery: ["machinery_1", "laboratory_1", "plant_1"],
+    gallery: [],
     short: "Octagonal tumble blender for uniform blending of granules with a larger fill volume than a double-cone.",
     quickSpecs: [
       { label: "Capacity", value: "50 – 5000 L" },
@@ -793,7 +794,7 @@ const RAW = [
     name: "Double Cone Blender",
     tag: "Tumble Blending",
     hero: "machinery_1",
-    gallery: ["machinery_3", "laboratory_1", "laboratory_2"],
+    gallery: [],
     short: "Symmetric twin-cone tumbler for gentle, dust-free blending of granules and fragile powders.",
     quickSpecs: [
       { label: "Capacity", value: "25 – 5000 L" },
@@ -831,7 +832,7 @@ const RAW = [
     name: "Ribbon Blender",
     tag: "Horizontal Blending",
     hero: "machinery_2",
-    gallery: ["machinery_3", "plant_1", "laboratory_2"],
+    gallery: [],
     short: "Twin helical ribbon geometry for gentle yet thorough blending of dry powders and granules.",
     quickSpecs: [
       { label: "Capacity", value: "25 – 10 000 L" },
@@ -869,7 +870,7 @@ const RAW = [
     name: "Plough Shear Mixer",
     tag: "High-Intensity Mixing",
     hero: "machinery_2",
-    gallery: ["machinery_1", "plant_1", "laboratory_2"],
+    gallery: [],
     short: "Plough shear mixer for rapid, high-intensity mixing of powders with optional choppers for de-agglomeration.",
     quickSpecs: [
       { label: "Capacity", value: "50 – 8000 L" },
@@ -910,7 +911,7 @@ const RAW = [
     name: "Elevator",
     tag: "Bin / Drum Elevator",
     hero: "plant_1",
-    gallery: ["machinery_1", "machinery_3", "laboratory_2"],
+    gallery: [],
     short: "Hydraulic elevator for lifting and docking IBCs, drums and bins onto process equipment at height.",
     quickSpecs: [
       { label: "Load", value: "100 – 1500 kg" },
@@ -946,8 +947,9 @@ const RAW = [
     category: "material-handling",
     name: "Tipper",
     tag: "Post / Column Tipper",
-    hero: "plant_1",
-    gallery: ["machinery_1", "machinery_3", "laboratory_2"],
+    hero: "plant_2",
+    motion: "plant_3",
+    gallery: [],
     short: "Column-type post tipper for discharging drums and IBCs into compression hoppers or blenders.",
     quickSpecs: [
       { label: "Load", value: "100 – 800 kg" },
@@ -982,8 +984,8 @@ const RAW = [
     category: "material-handling",
     name: "Power Transfer System",
     tag: "Powered Conveying & Transfer",
-    hero: "plant_1",
-    gallery: ["machinery_1", "machinery_2", "laboratory_2"],
+    hero: "plant_4",
+    gallery: [],
     short: "Powered transfer system for closed, dust-free movement of powders and granules between suites and equipment.",
     quickSpecs: [
       { label: "Rate", value: "50 – 2000 kg/hr" },
@@ -1017,8 +1019,8 @@ const RAW = [
     category: "material-handling",
     name: "IBC (Intermediate Bulk Container)",
     tag: "Storage & Transfer Container",
-    hero: "laboratory_2",
-    gallery: ["machinery_1", "plant_1", "machinery_3"],
+    hero: "laboratory_3",
+    gallery: [],
     short: "Stainless-steel IBCs for closed storage, transfer and blending of intermediates and finished products.",
     quickSpecs: [
       { label: "Volume", value: "25 – 3000 L" },
@@ -1055,8 +1057,8 @@ const RAW = [
     category: "material-handling",
     name: "Pallet Weighing Truck",
     tag: "Mobile Weighing",
-    hero: "laboratory_2",
-    gallery: ["machinery_2", "plant_1", "machinery_1"],
+    hero: "laboratory_4",
+    gallery: [],
     short: "Pallet truck with integrated weighing for mobile, traceable dispensing and batch verification on the shop floor.",
     quickSpecs: [
       { label: "Capacity", value: "1500 / 2000 kg" },
@@ -1093,8 +1095,8 @@ const RAW = [
     category: "cleaning",
     name: "Bin Wash System",
     tag: "Automatic Bin / IBC Washer",
-    hero: "plant_1",
-    gallery: ["machinery_1", "laboratory_2", "machinery_2"],
+    hero: "plant_6",
+    gallery: [],
     short: "Automatic bin wash system for validated cleaning and drying of IBCs, bins, drums and process containers.",
     quickSpecs: [
       { label: "Chamber", value: "Up to 3000 L bins" },
@@ -1131,8 +1133,8 @@ const RAW = [
     category: "cleaning",
     name: "CIP / WIP Skid",
     tag: "Clean / Wash In Place",
-    hero: "machinery_1",
-    gallery: ["plant_1", "machinery_2", "laboratory_2"],
+    hero: "machinery_4",
+    gallery: [],
     short: "Skid-mounted CIP / WIP system delivering validated cleaning cycles to granulators, dryers, blenders and vessels.",
     quickSpecs: [
       { label: "Tanks", value: "1 – 3" },
@@ -1217,6 +1219,7 @@ export const PRODUCT_DETAILS = Object.fromEntries(
       {
         ...p,
         hero: real ? real[0] : p.hero,
+        hero1: real ? real[1] : p.hero1,
         gallery: real ? real.slice(1) : p.gallery,
         categoryName: cat?.name || "",
         howItWorks: HOW_BY_CATEGORY[p.category] || HOW_GRANULATING,
