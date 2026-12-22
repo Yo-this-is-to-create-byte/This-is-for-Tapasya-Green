@@ -56,7 +56,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section alt index={2} kicker="Our Story" title="From 1962 to now." testid="section-our-story">
+      {/* <Section alt index={2} kicker="Our Story" title="From 1962 to now." testid="section-our-story">
         <div className="border-t border-black/15">
           {TIMELINE.map((t, i) => (
             <motion.div key={t.year} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }}
@@ -67,9 +67,9 @@ export default function AboutPage() {
             </motion.div>
           ))}
         </div>
-      </Section>
+      </Section> */}
 
-      <Section index={3} kicker="What We Do" title="Solid formulation, end to end." testid="section-what-we-do"
+      <Section index={2} kicker="What We Do" title="Solid formulation, end to end." testid="section-what-we-do"
         note="From dispensary to compression, we deliver individual machines and complete integrated lines.">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16">
           {[
@@ -90,7 +90,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section alt index={4} kicker="Our Expertise" title="Where our engineering runs deep." testid="section-expertise">
+      <Section alt index={3} kicker="Our Expertise" title="Where our engineering runs deep." testid="section-expertise">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
             { title: "Process Design", body: "Recipe-driven scale-up from R&D through to multi-tonne output." },
@@ -105,7 +105,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section index={5} kicker="Manufacturing & Engineering" title="Built in India, to global standard." testid="section-manufacturing"
+      <Section index={4} kicker="Manufacturing & Engineering" title="Built in India, to global standard." testid="section-manufacturing"
         note="In-house fabrication, machining, polishing, assembly and testing under one roof.">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <img src={IMAGES.plant_1} alt="Manufacturing facility" className="w-full aspect-[4/3] object-cover border border-black/10" />
@@ -127,7 +127,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section dark index={6} kicker="Quality & Certifications" title="Regulatory-ready by default." testid="section-certifications">
+      <Section dark index={5} kicker="Quality & Certifications" title="Regulatory-ready by default." testid="section-certifications">
         <div className="flex flex-wrap gap-3">
           {CERTS.map((c) => (
             <span key={c} className="font-mono uppercase text-xs tracking-[0.2em] border border-white/25 px-4 py-2.5 text-white/85">{c}</span>
@@ -150,7 +150,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section alt index={8} kicker="Leadership / Team" title="The people behind the machines." testid="section-leadership">
+      {/* <Section alt index={8} kicker="Leadership / Team" title="The people behind the machines." testid="section-leadership">
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {LEADERSHIP.map((p) => (
             <div key={p.role} className="bg-white border border-black/10 p-5">
@@ -160,7 +160,7 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
-      </Section>
+      </Section> */}
 
       <EnquiryForm
         testid="about-enquiry"
