@@ -15,11 +15,11 @@ const ENQUIRY_CHANNELS = [
 const OFFICES = [
   { region: "Headquarters", name: "Pune, India", address: " Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra", phone: CONTACT.phone },
   { region: "Regional Office", name: "Mumbai India", address: "Door No. A 212, Wagle Industrial Estate, Road No. 30, Wagle Estate, Thane West - 400604, Maharashtra", phone: "+971 4 000 0000" },
-  { region: "Regional Partner", name: "South East Asia", address: "Singapore", phone: "+65 6000 0000" },
+  //{ region: "Regional Partner", name: "South East Asia", address: "Singapore", phone: "+65 6000 0000" },
   { region: "Regional Partner", name: "Manufacturing Unit", address: "Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra", phone: "+254 700 000 000" },
 ];
 
-const WHATSAPP = CONTACT.phone.replace(/[^0-9]/g, "");
+const WHATSAPP = CONTACT.whatsapp.replace(/[^0-9]/g, "");
 
 export default function ContactPage() {
   const [form, setForm] = useState({
@@ -203,7 +203,7 @@ export default function ContactPage() {
           <iframe
             title="Prochem Tapasya location"
             data-testid="contact-map"
-            src="https://www.google.com/maps?q=Pune%2C%20Maharashtra%2C%20India&output=embed"
+            src="https://www.google.com/maps?q=Mumbai%2C%20Maharashtra%2C%20India&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0 }}
