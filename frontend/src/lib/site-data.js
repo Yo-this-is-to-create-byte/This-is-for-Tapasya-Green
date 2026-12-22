@@ -7,13 +7,52 @@ export const IMAGES = {
     "https://images.unsplash.com/photo-1513828646384-e4d8ec30d2bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxzdGFpbmxlc3MlMjBzdGVlbCUyMGluZHVzdHJpYWwlMjBtYWNoaW5lcnl8ZW58MHx8fHwxNzg0MTIxMTE3fDA&ixlib=rb-4.1.0&q=85",
   machinery_3:
     "https://images.unsplash.com/photo-1513828742140-ccaa28f3eda0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxzdGFpbmxlc3MlMjBzdGVlbCUyMGluZHVzdHJpYWwlMjBtYWNoaW5lcnl8ZW58MHx8fHwxNzg0MTIxMTE3fDA&ixlib=rb-4.1.0&q=85",
+  machinery_4:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Photorealistic%20Stainless%20Steel%20Pump%20Assembly.png",
+  
   laboratory_1:
     "https://images.unsplash.com/photo-1518152006812-edab29b069ac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxsYWJvcmF0b3J5JTIwZXF1aXBtZW50JTIwc2NpZW5jZXxlbnwwfHx8fDE3ODQxMjExMTh8MA&ixlib=rb-4.1.0&q=85",
   laboratory_2:
     "https://images.unsplash.com/photo-1614308456595-a59d48697ea8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwzfHxsYWJvcmF0b3J5JTIwZXF1aXBtZW50JTIwc2NpZW5jZXxlbnwwfHx8fDE3ODQxMjExMTh8MA&ixlib=rb-4.1.0&q=85",
-  plant_1:
-    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Industrial%20Facility%20Exterior%20Without%20Signboard.png",
-};
+  laboratory_3:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Hopper%20Bin%20on%20Wheels.png",
+  laboratory_4:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Digital%20Weighing%20Pallet%20Jack.png",
+   plant_1:
+    "https://images.unsplash.com/photo-1778354080876-e3c710e450ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxwaGFybWFjZXV0aWNhbCUyMG1hbnVmYWN0dXJpbmclMjBwbGFudHxlbnwwfHx8fDE3ODQxMjExMTd8MA&ixlib=rb-4.1.0&q=85",
+  plant_2:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Processing%20Hopper%20Machine.png",
+  plant_3:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Polished%20Stainless%20Steel%20Hopper%20Assembly(1).png",
+PlcHmiandup:
+    "/products/StainlessSteelControlRoomHMI.png", 
+  Bespokewhenneeded:
+    "/products/EngineeringCollaborationintheFactory.png", 
+
+  Pilotbeforeyouproduce:
+    "/products/SterilePilotPlantPowderProcessing.png", 
+  InHouseFabrication:
+    "/products/StainlessSteelFabricationWorkshop.png",
+  DesignforScale:
+    "/products/IndustrialEngineeratWork.png" , 
+
+    FatToPq:
+    "/products/PharmaceuticalFATtoPQChecklistInspection.png", 
+  onsite:
+    "/products/IndustrialVesselInstallationTeam.png",
+  Endtoend:
+    "/products/IndustrialPowderProcessingFacility.png" ,
+  Backingyouup:
+    "/products/TechnicalSupportWorkspace.png" , 
+    plant_4:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Industrial%20Mixing%20System.png",
+ 
+  plant_5:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Cleanroom%20Chamber%20with%20Hopper.png",
+  plant_6:
+    "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Industrial%20Mixing%20System.png",
+
+  };
 
 export const CATEGORIES = _CATEGORIES;
 export const PRODUCT_DETAILS = _PRODUCT_DETAILS;
@@ -85,5 +124,6 @@ export const INDUSTRIES = ["Pharmaceutical", "Nutraceutical", "Food", "Chemical"
 export const CONTACT = {
   email: "info@prochemtapasya.com",
   phone: "+91 2135686275",
+  whatsapp: "+91 97439 95318",
   address: " Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra",
 };
