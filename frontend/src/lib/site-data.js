@@ -51,6 +51,28 @@ PlcHmiandup:
     "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Cleanroom%20Chamber%20with%20Hopper.png",
   plant_6:
     "https://6b22e77216680718ad3e6be1.imgix.net/sandbox/Stainless%20Steel%20Industrial%20Mixing%20System.png",
+  drying:
+         "/products/images/drying_1080x1080.jpg", 
+  conveying:
+    "/products/images/conveying_1080x1080.jpg",
+  containment:
+    "/products/images/containment_1080x1080.jpg" , 
+
+    classifying:
+    "/products/images/classifying_1080x1080.jpg", 
+  blending:
+    "/products/images/blending_1080x1080.jpg",
+  granulating:
+    "/products/images/granulating_1080x1080.jpg" ,
+    
+    classifying:
+    "/products/images/classifying_1080x1080.jpg", 
+  turnkey:
+    "/products/images/turnkey-solutions_1080x1080.jpg",
+  sifting:
+    "/products/images/sifting_1080x1080.jpg" ,
+    milling:
+    "/products/images/milling_1080x1080.jpg" 
 
   };
 
@@ -77,11 +99,11 @@ export const STATS = [
 ];
 
 export const CAPABILITIES = [
-  { n: "01", name: "Granulating", img: "machinery_1", desc: "High shear mixer granulators and binder preparation for uniform particle growth." },
-  { n: "02", name: "Drying", img: "plant_1", desc: "Fluid bed, tray and roto cone vacuum dryers for precise moisture control." },
-  { n: "03", name: "Milling", img: "machinery_3", desc: "Cone mills, multi mills and sifters for consistent, repeatable size reduction." },
-  { n: "04", name: "Blending", img: "machinery_2", desc: "V, conta, octagonal and ribbon blenders for homogeneous batches." },
-  { n: "05", name: "Material Handling", img: "laboratory_1", desc: "IBCs, elevators, tippers and weighing for closed, traceable transfer." },
+  { n: "01", name: "Granulating", img: "granulating", desc: "High shear mixer granulators and binder preparation for uniform particle growth." },
+  { n: "02", name: "Drying", img: "drying", desc: "Fluid bed, tray and roto cone vacuum dryers for precise moisture control." },
+  { n: "03", name: "Milling", img: "milling", desc: "Cone mills, multi mills and sifters for consistent, repeatable size reduction." },
+  { n: "04", name: "Blending", img: "blending", desc: "V, conta, octagonal and ribbon blenders for homogeneous batches." },
+  { n: "05", name: "Material Handling", img: "conveying", desc: "IBCs, elevators, tippers and weighing for closed, traceable transfer." },
   { n: "06", name: "Cleaning", img: "laboratory_2", desc: "Bin wash systems and CIP / WIP skids for validated cleaning." },
 ];
 
@@ -123,6 +145,7 @@ export const INDUSTRIES = ["Pharmaceutical", "Nutraceutical", "Food", "Chemical"
 
 export const CONTACT = {
   email: "info@prochemtapasya.com",
+  aboutemail: "sales@prochemtapasya.com",
   phone: "+91 2135686275",
   whatsapp: "+91 97439 95318",
   address: " Gat No.448, Success Industrial Park, Nighoje, Tal. Khed, Dist. Pune 410 501, Maharashtra",
