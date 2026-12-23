@@ -19,15 +19,15 @@ export default function Footer() {
             (Start a Project)
           </span>
           <h2 className="mt-6 font-display font-bold uppercase tracking-tighter leading-[0.85] text-6xl md:text-8xl lg:text-9xl text-ink">
-            Let's build<br />your line
+            Engineering the <br />Future of Pharma
             <span className="text-prochem-red">.</span>
           </h2>
           <a
             data-testid="contact-email-cta"
-            href={`mailto:${CONTACT.email}`}
+            href={`mailto:${CONTACT.aboutemail}`}
             className="group mt-10 inline-flex items-center gap-3 bg-ink text-white pl-8 pr-6 py-4 font-mono uppercase text-sm tracking-[0.15em] hover:bg-prochem-red transition-colors"
           >
-            {CONTACT.email}
+            {CONTACT.aboutemail}
             <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
           </a>
         </motion.div>
