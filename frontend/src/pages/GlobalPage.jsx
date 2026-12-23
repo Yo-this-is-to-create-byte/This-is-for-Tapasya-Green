@@ -7,11 +7,11 @@ import { IMAGES } from "@/lib/site-data";
 
 const REGIONS = [
   { region: "South Asia", countries: ["India (HQ)", "Bangladesh", "Sri Lanka", "Nepal"] },
-  { region: "Middle East", countries: ["UAE", "Saudi Arabia", "Oman", "Jordan"] },
-  { region: "Africa", countries: ["Kenya", "Nigeria", "Egypt", "South Africa", "Morocco"] },
-  { region: "South East Asia", countries: ["Vietnam", "Indonesia", "Malaysia", "Philippines", "Thailand"] },
-  { region: "Europe", countries: ["Germany", "Turkey", "Poland", "Spain"] },
-  { region: "Americas", countries: ["Brazil", "Mexico", "Colombia"] },
+  { region: "Middle East", countries: ["UAE", "Saudi Arabia", "Oman", "Jordan", "Ymen", "Iran", "Turkey"] },
+  { region: "Africa", countries: ["Kenya", "Nigeria", "Egypt", "South Africa", "Morocco", "Algeria", "Ethiopia"] },
+  { region: "South East Asia", countries: ["Vietnam", "Indonesia", "Malaysia", "Philippines", "Thailand", "Bhutan", "Russia"] },
+  //{ region: "Europe", countries: ["Germany", "Turkey", "Poland", "Spain"] },
+  { region: "Americas", countries: ["Brazil", "Mexico", "Colombia", "Canada"] },
 ];
 
 const PROJECTS = [
