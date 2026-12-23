@@ -46,7 +46,7 @@ export default function AboutPage() {
           {[
             { k: "60+", l: "Years of engineering" },
             { k: "30+", l: "Countries served" },
-            { k: "#1", l: "Saizoner market leader" },
+            { k: "#1", l: "HSMG" },
           ].map((s, i) => (
             <motion.div key={s.l} custom={i} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true }} className="border-t border-black/15 pt-4">
               <p className="font-display font-bold uppercase text-5xl md:text-6xl text-ink leading-none">{s.k}</p>
