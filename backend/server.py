@@ -19,9 +19,13 @@ from routes.uploads import router as uploads_router
 from seed import seed_defaults
 
 # --- MongoDB ---
-mongo_url = os.environ["MONGO_URL"]
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ["DB_NAME"]]
+mongo_url = os.environ.get("MONGO_URL", "").strip()
+db_name = os.environ.get("DB_NAME", "").strip()
+if not mongo_url or not db_name:
+    raise RuntimeError("MONGO_URL and DB_NAME must be set")
+
+client = AsyncIOMotorClient(mongo_url, serverSelectionTimeoutMS=5000)
+db = client[db_name]
 
 
 def get_db():
